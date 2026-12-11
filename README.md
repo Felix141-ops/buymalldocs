@@ -1,8 +1,10 @@
 # Buymall Supermarket Privacy and Account Deletion Pages
 
-Lightweight, responsive privacy policy and account deletion information pages built with plain HTML, CSS, and vanilla JavaScript. No dependencies, build tools, server, analytics, or tracking scripts are required.
+Lightweight, responsive privacy policy, account deletion, and terms of service pages built with plain HTML, CSS, and vanilla JavaScript. No dependencies, build tools, server, analytics, or tracking scripts are required.
 
 The public account deletion page is `delete-account.html`. Once deployed, its URL can be provided as Buymall's external account deletion URL. It explains how customers can submit a request; it does not delete accounts automatically.
+
+The terms page is `terms-of-service.html` and is linked from the other site pages.
 
 ## Run locally
 
@@ -31,5 +33,7 @@ Open `index.html` in a browser. The page loads its styles and script from relati
 - Replace `[INSERT OFFICIAL SUPPORT EMAIL]` in `delete-account.html` and set that official address as the `mailto:` recipient on the email link. Its subject is prefilled as requested.
 - Update the canonical URL in the `<link rel="canonical">` tag to the final privacy-policy URL.
 - Update the canonical URL in `delete-account.html` to the final account deletion page URL.
+- Update the canonical URL in `terms-of-service.html` to the final terms page URL.
 - Update the clearly marked main website URL placeholders in the header and footer. Those links currently point to the contact section rather than an invented URL.
 - Review the privacy policy with your organization or legal adviser before publication.
+- Review the Terms of Service with your organization or legal adviser before publication.
